@@ -3,7 +3,7 @@
 Position-independent shellcode templates, encoders, and test harness for **x86-64** and **AArch64** Linux.
 
 ## Quick Start
-
+## DISCLAIMER: For authorized security research and educational purposes only
 ### Requirements
 - **clang** (LLVM 15+)
 - **ld.lld** (LLVM linker)
