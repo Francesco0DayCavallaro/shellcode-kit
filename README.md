@@ -248,8 +248,8 @@ shellcode-kit/
 
 ## Related Projects
 
-- [`freestanding-elf-stub`](../freestanding-elf-stub) — Minimal ELF templates (x86_64/aarch64)
-- [`ghidra-headless-triage`](../ghidra-headless-triage) — Static binary analysis via Ghidra
+- [`freestanding-elf-stub`](github.com/Francesco0DayCavallaro/freestanding-elf-stub) — Minimal ELF templates (x86_64/aarch64)
+- [`ghidra-headless-triage`](github.com/Francesco0DayCavallaro/ghidra-headless-triage) — Static binary analysis via Ghidra
 
 ## License
 
